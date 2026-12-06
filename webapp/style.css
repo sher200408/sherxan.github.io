@@ -1,0 +1,47 @@
+body{
+    margin:0;
+    padding: 0;
+    font-size: 18px;
+    color:var(--tg-theme-text-color);
+    background:var(--tg-theme-bg-color)
+}
+
+.container{
+    max-width: 390px;
+}
+.inner{
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr;
+    grid-template-rows: 220px 220px 220px ;
+}
+.img{
+    width: 140px;
+}
+
+.item{
+    text-align: center;
+}
+
+
+
+.btn{
+    margin-top: 8px;
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    background:rgb(248,168,24);
+    border-radius:10px;
+    color:#fff;
+    text-transform: uppercase;
+    font-weight: 700;
+
+    transition: background .2s linear;
+}
+
+.btn:hover{
+    background:limegreen;
+}
+
+.usercard{
+    text-align: center;
+}

@@ -1,12 +1,15 @@
 
-from aiogram import Dispatcher, types
+import os,asyncio
 
-from aiogram.types import Message
+from aiogram import Dispatcher, Bot
+
+from dotenv import load_dotenv
 
 from routes.routes import router
 
+load_dotenv()
 
-TOEKN = geten("BOT_TOKEN")
+TOKEN = os.getenv("BOT_TOKENT")
 
 
 dp = Dispatcher()
@@ -15,10 +18,13 @@ dp.include_router(router)
 
 
 async def main():
+    if not TOKEN:
+        print("Xatolik: BOT_TOKEN topilmadi! .env fayilni tekshiring. ")
+        return
     
-    print("bot started")
+    print("bot started Ishlaypati")
     
-    bot = Bot(token=TOEKN)
+    bot = Bot(token=TOKEN)
     
     await dp.start_polling(bot)
 
