@@ -2,9 +2,8 @@
 venv/
 .venv/
 env/
-.env
 # Maxfiy sozlamalar (Tokenlar)
-.env
+
 
 # Ma'lumotlar bazasi fayllari
 *.db
